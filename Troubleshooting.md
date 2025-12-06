@@ -1,4 +1,4 @@
-Common issues and solutions
+### Common issues and solutions
 
 - Gradle build fails with version mismatch:
   - Check `gradle.properties`, root `build.gradle.kts`, and `app/build.gradle.kts` for consistent versions.
