@@ -10,7 +10,13 @@ Key repo facts
 - Release optimizations: proguard-rules.pro
 
 Download options
-- Google Play: Install from the Play Store for automatic updates and the simplest installation experience: https://play.google.com/store/apps/details?id=com.yg.mileage&utm_source=na_Med
+- Google Play (recommended):
+  
+  <a href="https://play.google.com/store/apps/details?id=com.yg.mileage&utm_source=na_Med" target="_blank" rel="noopener noreferrer">
+    <img width="239" height="71" alt="GetItOnGooglePlay_Badge_Web_color_English" src="https://github.com/user-attachments/assets/861fa019-7887-4dc7-a451-54f665979d8b" />
+  </a>
+
+
 - GitHub Releases / APK: Download built APKs or release artifacts from this repository's Releases page: https://github.com/yg-sudo/MyMileage/releases. This is useful for sideloading or when the Play Store build is not available.
 
 See the repository README for a quick overview: https://github.com/yg-sudo/MyMileage/blob/master/README.md
