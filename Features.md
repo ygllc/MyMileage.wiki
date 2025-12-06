@@ -1,4 +1,4 @@
-# Features
+Features
 
 The app implements the core functionality expected of a mileage tracker. Based on files in the repository, here are the primary features to document and test:
 
