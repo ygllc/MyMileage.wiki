@@ -5,5 +5,5 @@ The repository includes `app/google-services.json`, which indicates Firebase ser
 3. Download the generated `google-services.json` and replace `app/google-services.json` in the repository.
 4. Make sure the Firebase SDK entries (if any) are present in `app/build.gradle.kts`. Run a Gradle sync.
 
-Security note
+### Security note
 - Do not commit secrets (API keys beyond what Firebase puts in google-services.json) or service account files to the public repo. If you need to store sensitive credentials for CI, use secret storage.
