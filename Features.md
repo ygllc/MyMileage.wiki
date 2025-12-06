@@ -1,6 +1,4 @@
-Features
-
-The app implements the core functionality expected of a mileage tracker. Based on files in the repository, here are the primary features to document and test:
+The app implements the core functionality expected of a mileage tracker:
 
 - Trip logging (start/stop trip, record distance and time)
 - Manual and automatic mileage entry
