@@ -6,7 +6,8 @@
   
 **A**: You have two primary options:
 
-- Google Play (recommended):  
+- Google Play (recommended):
+  
   <a href="https://play.google.com/store/apps/details?id=com.yg.mileage&utm_source=na_Med" target="_blank" rel="noopener noreferrer">
     <img width="239" height="71" alt="GetItOnGooglePlay_Badge_Web_color_English" src="https://github.com/user-attachments/assets/861fa019-7887-4dc7-a451-54f665979d8b" />
   </a>
