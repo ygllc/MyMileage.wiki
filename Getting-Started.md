@@ -1,14 +1,18 @@
-Prerequisites
+### Prerequisites
 - Android Studio (prefer the latest stable release)
 - JDK 11+ (as required by the Gradle config)
 - Android SDKs and emulators as needed
 
-Download & Install
+### Download & Install:
 You have three main ways to obtain and run MyMileage:
 
-1. Google Play (recommended if available)
-   - Install from the Play Store: https://play.google.com/store/apps/details?id=com.yg.mileage&utm_source=na_Med
-   - Installing from Play gives you automatic updates and is the simplest approach for end users.
+1. Google Play (recommended if available)  
+
+   <a href="https://play.google.com/store/apps/details?id=com.yg.mileage&utm_source=na_Med" target="_blank" rel="noopener noreferrer">
+     <img width="239" height="71" alt="GetItOnGooglePlay_Badge_Web_color_English" src="https://github.com/user-attachments/assets/861fa019-7887-4dc7-a451-54f665979d8b" />
+   </a>  
+
+   Installing from Play gives you automatic updates and is the simplest approach for end users.
 
 2. GitHub Releases / APK (manual install)
    - Visit: https://github.com/yg-sudo/MyMileage/releases
